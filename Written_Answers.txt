@@ -1,0 +1,25 @@
+Activity 9 - Written Answers
+
+1. Why must a traversal on a graph with cycles track visited vertices?
+A graph with cycles can lead back to a vertex that was already visited. Tracking visited vertices prevents the program from visiting the same vertices repeatedly and getting stuck in an infinite loop.
+
+2. What is the difference between recursive DFS and iterative DFS?
+Recursive DFS uses function calls to move through the graph. Iterative DFS uses a stack to keep track of which vertex to visit next.
+
+3. What data structure does BFS use?
+BFS uses a queue. It visits vertices in the order they are discovered, starting with the nearest vertices.
+
+4. What do distance and parent mean in BFS?
+Distance is the number of edges from the starting vertex to another vertex. Parent is the vertex from which a vertex was first discovered. A value of -1 means the vertex was not reached or has no parent.
+
+5. What is a connected component?
+A connected component is a group of vertices where every vertex can be reached from the other vertices in that group.
+
+6. What does it mean for a graph to be bipartite?
+A graph is bipartite if its vertices can be divided into two groups so that no edge connects two vertices in the same group.
+
+7. What is the time complexity of DFS and BFS using an adjacency list?
+Both DFS and BFS take O(V + E) time, where V is the number of vertices and E is the number of edges.
+
+8. What is the space complexity of DFS and BFS?
+Both can use O(V) extra space for the visited information and the stack, recursion calls, or queue.
